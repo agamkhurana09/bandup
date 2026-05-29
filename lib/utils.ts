@@ -1,0 +1,1 @@
+import { type ClassValue, clsx } from 'clsx'; import { twMerge } from 'tailwind-merge'; export function cn(...inputs: ClassValue[]){return twMerge(clsx(inputs));} export function formatBand(v:number){return Number.isInteger(v)?v.toFixed(1).replace('.0',''):v.toFixed(1);} 
